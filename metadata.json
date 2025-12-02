@@ -1,0 +1,7 @@
+{
+  "name": "GeoFind & Review",
+  "description": "A smart product and business finder powered by Gemini with Google Maps Grounding to find the best rated places and products near you.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
